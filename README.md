@@ -1,14 +1,28 @@
-<p align="center"><img src="logo.svg" width="120" alt="toastlet logo"></p>
+<p align="center"><a href="README-fa.md">📖 نسخه فارسی</a></p>
 
-![toastlet banner](banner.jpg)
+<p align="center">
+  <img src="logo.svg" alt="toastlet logo" width="200" height="200">
+</p>
 
-# toastlet
+<h1 align="center">toastlet</h1>
 
-![version](https://img.shields.io/badge/version-0.2.0-0284c7)
-![gzip size](https://img.shields.io/badge/gzip-3_KB-0284c7)
-![license](https://img.shields.io/badge/license-MIT-green)
+<p align="center">Tiny toast notifications. Zero dependencies, zero config — include the file and call <code>Toastlet.show()</code>.</p>
 
-Tiny toast notifications. Zero dependencies, zero config — include the file and call `Toastlet.show()`.
+<p align="center">
+  <a href="https://d1yak0.github.io/toastlet/"><strong>Explore the live demo »</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/D1YAK0/toastlet/releases"><img src="https://img.shields.io/badge/version-0.2.0-blue" alt="version 0.2.0"></a>
+  <a href="https://d1yak0.github.io/toastlet/"><img src="https://img.shields.io/badge/demo-live-brightgreen" alt="live demo"></a>
+  <img src="https://img.shields.io/badge/size-9%20KB%20min-blueviolet" alt="9 KB minified">
+  <img src="https://img.shields.io/badge/gzip-3%20KB-blueviolet" alt="3 KB gzipped">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <img src="banner.jpg" alt="toastlet banner — glass toast card on dark sky-blue" width="100%">
+</p>
 
 ```html
 <script src="toastlet.js"></script>

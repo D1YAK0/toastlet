@@ -1,14 +1,28 @@
-<p align="center"><img src="logo.svg" width="120" alt="لوگوی toastlet"></p>
+<p align="center"><a href="README.md">📖 English version</a></p>
 
-![بنر toastlet](banner.jpg)
+<p align="center">
+  <img src="logo.svg" alt="لوگوی toastlet" width="200" height="200">
+</p>
 
-# toastlet
+<h1 align="center">toastlet</h1>
 
-![version](https://img.shields.io/badge/version-0.2.0-0284c7)
-![gzip size](https://img.shields.io/badge/gzip-3_KB-0284c7)
-![license](https://img.shields.io/badge/license-MIT-green)
+<p align="center">اعلان‌های کوچک (توست) برای صفحه وب. بدون وابستگی، بدون تنظیمات — فایل را اضافه کنید و <code>Toastlet.show()</code> را صدا بزنید.</p>
 
-اعلان‌های کوچک (توست) برای صفحه وب. بدون وابستگی، بدون تنظیمات — فایل را اضافه کنید و `Toastlet.show()` را صدا بزنید.
+<p align="center">
+  <a href="https://d1yak0.github.io/toastlet/"><strong>دموی زنده را ببینید »</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/D1YAK0/toastlet/releases"><img src="https://img.shields.io/badge/version-0.2.0-blue" alt="version 0.2.0"></a>
+  <a href="https://d1yak0.github.io/toastlet/"><img src="https://img.shields.io/badge/demo-live-brightgreen" alt="live demo"></a>
+  <img src="https://img.shields.io/badge/size-9%20KB%20min-blueviolet" alt="9 KB minified">
+  <img src="https://img.shields.io/badge/gzip-3%20KB-blueviolet" alt="3 KB gzipped">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <img src="banner.jpg" alt="بنر toastlet" width="100%">
+</p>
 
 ```html
 <script src="toastlet.js"></script>
