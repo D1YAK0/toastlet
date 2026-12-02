@@ -118,10 +118,36 @@
   }
   #log:empty::before { content: "Events will appear here…"; color: var(--dim); }
   table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); color: var(--muted); vertical-align: top; }
   th { color: var(--ink); font-size: 14px; }
   td code { white-space: nowrap; }
   footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; text-align: center; }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px 56px; }
+    nav { padding: 12px 0; flex-wrap: wrap; row-gap: 8px; }
+    nav .brand { font-size: 16px; }
+    nav .brand img { width: 30px; height: 30px; }
+    nav .links { flex: 1 1 100%; margin-left: 0; gap: 2px; }
+    nav .links a { padding: 6px 10px; font-size: 13px; }
+    .badge { font-size: 12px; padding: 3px 10px; }
+    .hero { padding: 20px 0 4px; }
+    .hero img.logo { width: 96px; height: 96px; }
+    h1 { font-size: 30px; }
+    .tagline { font-size: 16px; margin-bottom: 18px; }
+    .hero .cta { margin: 18px 0 4px; gap: 10px; }
+    .btn { padding: 11px 18px; font-size: 14px; }
+    h2 { font-size: 23px; margin: 36px 0 10px; }
+    h3 { font-size: 17px; margin: 22px 0 8px; }
+    .card { padding: 16px 18px; }
+    .demo-panel { padding: 16px; }
+    .demo-panel h3:not(:first-child) { margin-top: 18px; }
+    footer { margin-top: 44px; }
+    pre { font-size: 13px; padding: 12px 14px; }
+    table { font-size: 13.5px; }
+    th, td { padding: 8px 10px; }
+    td code { white-space: normal; }
+  }
 </style>
 </head>
 <body>
@@ -261,6 +287,7 @@ npm install toastlet</code></pre>
   <section id="api">
     <h2>API</h2>
     <h3>Methods</h3>
+    <div class="table-scroll">
     <table>
       <tr><th>Call</th><th>Does what</th></tr>
       <tr><td><code>Toastlet.show(msg, opts)</code></td><td>Show a toast, returns a handle with <code>.element</code> and <code>.dismiss()</code></td></tr>
@@ -274,8 +301,10 @@ npm install toastlet</code></pre>
       <tr><td><code>Toastlet.init(options)</code></td><td>Change the global config</td></tr>
       <tr><td><code>Toastlet.version</code></td><td><code>'0.2.0'</code></td></tr>
     </table>
+    </div>
     <h3>Options</h3>
     <p>Per toast (<code>show(message, options)</code>) or global (<code>Toastlet.init({...})</code>, or <code>window.ToastletConfig</code> set before the script loads).</p>
+    <div class="table-scroll">
     <table>
       <tr><th>Option</th><th>Default</th><th>Does what</th></tr>
       <tr><td><code>type</code></td><td><code>'info'</code></td><td><code>'success'</code>, <code>'error'</code>, <code>'info'</code>, <code>'warning'</code></td></tr>
@@ -288,6 +317,7 @@ npm install toastlet</code></pre>
       <tr><td><code>colors</code></td><td><code>{}</code></td><td>your own palette — <code>{ success, error, info, warning, background, text }</code>; any subset works</td></tr>
       <tr><td><code>color</code></td><td>—</td><td>per-toast accent color, e.g. <code>'#7c3aed'</code></td></tr>
     </table>
+    </div>
     <p>Set <code>window.ToastletNoAuto = true</code> before loading to skip the automatic config read — then call <code>Toastlet.init()</code> yourself.</p>
     <h3>Custom colors</h3>
     <pre><code>Toastlet.init({
