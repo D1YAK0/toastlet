@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="120" alt="لوگوی toastlet"></p>
+
 ![بنر toastlet](banner.jpg)
 
 # toastlet
